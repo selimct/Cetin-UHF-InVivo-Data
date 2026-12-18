@@ -11,7 +11,8 @@
 [![ParquetPlot](https://raw.githubusercontent.com/selimct/ParquetPlot/refs/heads/main/resources/parquetplot-gitlab-badge.svg)](https://github.com/selimct/ParquetPlot)
 
 This repository contains the in vivo images and sequence information, for
-Furkan Selim Cetin's master's thesis at DKFZ Heidelberg.
+Furkan Selim Cetin's master's thesis at DKFZ Heidelberg. 
+The prospective sequence was derived from the provided retrospective sequence.
 
 
 ## Authorship
